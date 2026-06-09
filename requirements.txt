@@ -1,0 +1,10 @@
+astropy>=5.0
+numpy>=1.21
+matplotlib>=3.5
+scipy>=1.7
+batman-package>=2.4
+radvel>=1.4
+pytransit>=2.6
+corner>=2.2
+jupyter>=1.0
+notebook>=6.0
